@@ -34,7 +34,7 @@ Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
 
 Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Kickstarter!
 
-![http://www.fabcreator.com/images/fabcreator%20white-01.png](http://www.fabcreator.com/images/fabcreator%20white-01.png)
+![http://www.fabcreator.com/images/banner%203%20machines2.jpg](http://www.fabcreator.com/images/banner%203%20machines2.jpg)
 
 #  Paypal Links
 If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
