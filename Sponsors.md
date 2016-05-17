@@ -63,7 +63,7 @@ Shop:  [http://www.synthetos.com/](http://www.synthetos.com/)
 
 -- Riley donated a TinyG V8 to help develop the Comms layer
 
-![http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg](http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg}
+![http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg](http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg)
 
 #  Paypal Links
 If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
