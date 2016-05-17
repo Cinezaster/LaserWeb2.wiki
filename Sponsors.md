@@ -36,6 +36,12 @@ Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Ki
 
 ![http://www.fabcreator.com/images/banner%203%20machines2.jpg](http://www.fabcreator.com/images/banner%203%20machines2.jpg)
 
+###  DarklyLabs.com / Emblaser2
+
+Shop:  [https://darklylabs.com/emblaser2/](https://darklylabs.com/emblaser2/) 
+
+![https://darklylabs.com/wp-content/uploads/2016/04/press03tweaked-1024x575.png](https://darklylabs.com/wp-content/uploads/2016/04/press03tweaked-1024x575.png)
+
 #  Paypal Links
 If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
 
