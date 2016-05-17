@@ -50,7 +50,7 @@ Shop:  [https://darklylabs.com/emblaser2/](https://darklylabs.com/emblaser2/)
 
 ### Smoothieboard / Robotseed
 
-Shop: 
+Shop: [http://robotseed.com/index.php](http://robotseed.com/index.php]  or [http://shop.uberclock.com/products/smoothieboard](http://shop.uberclock.com/products/smoothieboard)
 
 -- Arthur donated a Smoothieboard X5 to help develop the Comms layer
 
