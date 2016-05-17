@@ -14,6 +14,15 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 
 ## Sponsors:
 
+### OpenBuildsPartStore.com
+
+Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
+
+-- Mark, as always is supporting the work I do! We are collaborating on several Open Source Hardware Projects
+
+![http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png](http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png)
+
+
 ### Robots-everywhere.com
 
 Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-everywhere.com/re_site/purchase/l-cheapo/)
@@ -22,17 +31,11 @@ Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-ev
 
 ![https://lh3.googleusercontent.com/-ZQ8L6QLhd00/VwZa9BJ25lI/AAAAAAAAPxM/t9fssBndBy4ww8mAxlkdsjx3TbQ1AMJBQ/w1580-h889-no/2016%2B-%2B1](https://lh3.googleusercontent.com/-ZQ8L6QLhd00/VwZa9BJ25lI/AAAAAAAAPxM/t9fssBndBy4ww8mAxlkdsjx3TbQ1AMJBQ/w1580-h889-no/2016%2B-%2B1)
 
-### OpenBuildsPartStore.com
-
-Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
-
--- Mark, as always is supporting the work I do!
-
-![http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png](http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png)
-
 ### FabCreator.com
 
 Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Kickstarter!
+
+-- Fabcreator is going to be running their lasers off LaserWeb2 
 
 ![http://www.fabcreator.com/images/banner%203%20machines2.jpg](http://www.fabcreator.com/images/banner%203%20machines2.jpg)
 
@@ -40,7 +43,27 @@ Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Ki
 
 Shop:  [https://darklylabs.com/emblaser2/](https://darklylabs.com/emblaser2/) 
 
+-- We are in talks with DarklyLabs to also use LaserWeb2 with their Emblaser2 when it launches.  Darklylabs is sponsoring hardware to @cinezaster to help develop the Comms layer
+
 ![https://darklylabs.com/wp-content/uploads/2016/04/press03tweaked-1024x575.png](https://darklylabs.com/wp-content/uploads/2016/04/press03tweaked-1024x575.png)
+
+
+### Smoothieboard / Robotseed
+
+Shop: 
+
+-- Arthur donated a Smoothieboard X5 to help develop the Comms layer
+
+![http://robotseed.com/img/p/4/2/42-tm_thickbox_default.jpg](http://robotseed.com/img/p/4/2/42-tm_thickbox_default.jpg)
+
+
+### Synthetos
+
+Shop:  [http://www.synthetos.com/](http://www.synthetos.com/)
+
+-- Riley donated a TinyG V8 to help develop the Comms layer
+
+![http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg](http://www.synthetos.com/wp-content/uploads/2013/02/8504718578_a8835fed8d_c-800x360.jpg}
 
 #  Paypal Links
 If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
