@@ -14,7 +14,7 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 
 ## Sponsors:
 
-*### Robots-everywhere.com
+### Robots-everywhere.com
 
 Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-everywhere.com/re_site/purchase/l-cheapo/)
 
@@ -22,7 +22,7 @@ Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-ev
 
 ![https://lh3.googleusercontent.com/-ZQ8L6QLhd00/VwZa9BJ25lI/AAAAAAAAPxM/t9fssBndBy4ww8mAxlkdsjx3TbQ1AMJBQ/w1580-h889-no/2016%2B-%2B1](https://lh3.googleusercontent.com/-ZQ8L6QLhd00/VwZa9BJ25lI/AAAAAAAAPxM/t9fssBndBy4ww8mAxlkdsjx3TbQ1AMJBQ/w1580-h889-no/2016%2B-%2B1)
 
-*### OpenBuildsPartStore.com
+### OpenBuildsPartStore.com
 
 Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
 
@@ -30,7 +30,7 @@ Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
 
 ![http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png](http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png)
 
-*### FabCreator.com
+### FabCreator.com
 
 Shop:  [http://www.fabcreator.com/](http://www.fabcreator.com/) and Coming to Kickstarter!
 
