@@ -63,7 +63,7 @@ If you have contributed anything to this project, even a single wiki entry or fi
 
 *[@nathanielstenzel](https://github.com/nathanielstenzel): I have helped some with the raster image support, some code cleanup, etc. Pay Pal seems to have red tape for donation buttons, so just call it a [**thank you**](http://paypal.me/NathanielStenzel) if you send me money to thank me for my work. I would gladly accept hardware like a laser diode with driver board. I could mount that on my little CNC router. 
 
-*Ariel Yahni[@cojarbi](https://github.com/cojarbi): Just a happy tester having fun and learning from this guys. Always going deep to make it better.[Donation greatly appreciated](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JCG99A7F2L67L) or just make your amazon purchases by clicking on the banners at my personal gadget page (http://www.elgadget.club)
+*Ariel Yahni[@cojarbi](https://github.com/cojarbi): Just a happy tester having fun and learning from this guys. Always going deep to make it better.[Donation greatly appreciated](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JCG99A7F2L67L) or [just make your amazon purchases by clicking on the banners at my personal gadget page](http://www.elgadget.club)
 
 ## Community:  
 Looking for a nice community of Laser users who like hacking their machines?
