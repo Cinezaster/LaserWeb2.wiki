@@ -7,6 +7,39 @@ These are tinyG test platform settings for Laserweb. Configured by Matt Herrera.
 {"r":{"3":{"ma":1,"sa":1.800,"tr":59.6976,"mi":8,"po":0,"pm":2}},"f":[1,0,0,9510]}
 {"r":{"4":{"ma":2,"sa":1.800,"tr":8.0000,"mi":4,"po":0,"pm":2}},"f":[1,0,0,5463]}
 ```
+### Set settings
+```
+// Axis X
+{"1ma":0}
+{"1sa":1.800}
+{"1tr":59.6976}
+{"1mi":4}
+{"1po":1}
+{"1pm":2}
+
+// Axis Y
+{"2ma":1}
+{"2sa":1.800}
+{"2tr":59.6976}
+{"2mi":8}
+{"2po":1}
+{"2pm":2}
+
+{"3ma":1}
+{"3sa":1.800}
+{"3tr":59.6976}
+{"3mi":8}
+{"3po":0}
+{"3pm":2}
+
+// Axis Z
+{"4ma":2}
+{"4sa":1.800}
+{"4tr":8.0000}
+{"4mi":4}
+{"4po":0}
+{"4pm":2}
+```
 
 ## Get the Q? settings `{"q":""}`
 ```
